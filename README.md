@@ -1,8 +1,8 @@
 
 <div style="background-color: #44EBA6; 
     height:100%; 
-    width:100%
-    text-align:center;">
+    width:100%;
+    ">
   ## Hi there 👋
 </div>
 
