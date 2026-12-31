@@ -1,4 +1,10 @@
-## Hi there 👋
+
+<div style="background-color:44EBA6; 
+    height:100%; 
+    width:100%
+    text-align:center;"
+  ## Hi there 👋
+</div>
 
 <!--
 **JuliusLopez-dev/JuliusLopez-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
