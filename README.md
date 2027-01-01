@@ -1,216 +1,234 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-# `>_ AZARIEL605`
+# `>_ JULIUSLOPEZ-DEV`
 
-### `FULL-STACK WEB DEVELOPER | SOFTWARE ENTHUSIAST`
+### `FULL-STACK WEB DEVELOPER`
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Building+web-based+applications...;Exploring+backend+%26+frontend+technologies...;Turning+ideas+into+functional+software](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=650\&lines=Initializing+developer+profile...;Building+web-based+applications...;Exploring+backend+%26+frontend+technologies...;Turning+ideas+into+functional+software)." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Hello%2C+World!+I'm+Julius.;Building+Digital+Experiences...;Developing+Web+Applications...;Learning.+Building.+Innovating." alt="Typing SVG" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0077B6,100:00BFFF&height=130&section=header&text=CODE.%20BUILD.%20INNOVATE.&fontSize=25&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45](https://capsule-render.vercel.app/api?type=waving\&color=0:001F3F,50:0077B6,100:00BFFF\&height=130\&section=header\&text=CODE.%20BUILD.%20INNOVATE.\&fontSize=25\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=45)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:00BFFF&height=140&section=header&text=BUILD%20BEYOND%20LIMITS&fontSize=25&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" width="100%" />
 
-\
+[![GitHub](https://img.shields.io/badge/GitHub-JuliusLopez--dev-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)](https://github.com/JuliusLopez-dev)
+[![Profile Views](https://komarev.com/ghpvc/?username=JuliusLopez-dev&style=for-the-badge&color=0077B6)](https://github.com/JuliusLopez-dev)
 
-
-\</div>
+</div>
 
 ---
 
-## `01 // WHOAMI`
+## `01. SYSTEM_IDENTITY`
 
 ```bash
-$ whoami
-> Azariel605
+┌──(julius㉿developer)-[~]
+└─$ whoami
 
-$ role
-> Aspiring Full-Stack Web Developer
-
-$ mission
-> Building functional, responsive, and practical
-> software solutions through continuous learning.
-
-$ interests
-> Web Development
-> Backend Development
-> Database Management
-> Artificial Intelligence
-> Software Engineering
+Name       : Julius Lopez
+Role       : Aspiring Full-Stack Developer
+Focus      : Web Development & Software Engineering
+Interests  : AI Integration, Backend & Databases
+Status     : Continuously Learning...
 ```
 
-Hello! I'm a developer passionate about building software applications, exploring modern technologies, and transforming ideas into functional digital solutions.
+Hello! I'm Julius, an aspiring Full-Stack Web Developer passionate about creating functional, responsive, and user-friendly software applications.
 
-I enjoy working across frontend and backend development, designing database-driven systems, integrating APIs, and continuously improving my programming and problem-solving skills.
+I enjoy exploring different technologies, developing database-driven systems, integrating APIs, and transforming ideas into practical software solutions.
 
-I believe in learning by building, experimenting, and solving real-world problems through technology.
+My development philosophy:
 
----
-
-## `02 // TECH STACK`
-
-**Frontend Development**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,bootstrap\&theme=dark)" /> \</p>
-
-**Backend Development**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=php,python,fastapi&theme=dark](https://skillicons.dev/icons?i=php,python,fastapi\&theme=dark)" /> \</p>
-
-**Database & Infrastructure**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,firebase&theme=dark](https://skillicons.dev/icons?i=mysql,firebase\&theme=dark)" /> \</p>
-
-**Development Tools**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,linux\&theme=dark)" /> \</p>
-
-**Additional Technologies**
-
-- Flutter & Dart
-- REST API Integration
-- FastAPI Backend Development
-- Retrieval-Augmented Generation (RAG)
-- Pinecone Vector Database
-- Gemini API Integration
-- PHP & MySQL Database-Driven Applications
+> Learn continuously. Build practically. Improve relentlessly.
 
 ---
 
-## `03 // FEATURED PROJECTS`
+## `02. TECHNOLOGIES & TOOLS`
 
-### `[01] T.U.S.K. — AI Admissions Chatbot`
+**// Frontend Development**
 
-**Development of an AI-Powered Admissions and Applicant Support Chatbot**
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" />
+</p>
 
-An AI-powered institutional admissions assistant designed to help applicants access information about admissions, academic programs, requirements, and other college-related inquiries.
+**// Backend Development**
 
-**Technologies:**
+<p>
+<img src="https://skillicons.dev/icons?i=php,python,fastapi,flask&theme=dark" />
+</p>
+
+**// Database & Cloud Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,firebase&theme=dark" />
+</p>
+
+**// Development Environment**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" />
+</p>
+
+**// Additional Technologies & Concepts**
+
+```text
+[+] REST API Integration
+[+] Retrieval-Augmented Generation (RAG)
+[+] Gemini API
+[+] Pinecone Vector Database
+[+] Flutter & Dart
+[+] Database Design
+[+] AI-Powered Applications
+[+] Version Control
+```
+
+---
+
+## `03. SELECTED PROJECTS`
+
+### `01 / T.U.S.K.`
+
+**AI-Powered Admissions & Applicant Support Chatbot**
+
+An institutional admissions support chatbot designed to assist applicants in accessing college-related information through AI-powered conversational interactions.
+
+**Technology Stack**
+
 `PHP` `Python` `FastAPI` `Gemini API` `Pinecone` `RAG`
 
-**Key Components:**
+**Features & Implementation**
 
-- AI-powered question and answer system.
-- Retrieval-Augmented Generation (RAG).
+- AI-powered conversational interface.
+- Retrieval-Augmented Generation architecture.
 - PDF-based knowledge retrieval.
 - Backend API integration.
-- Admissions-focused conversational support.
+- Admissions information assistance.
+- Knowledge-base management.
 
-[View Repository](https://github.com/Azariel605/TUSK)
+[<img src="https://img.shields.io/badge/VIEW_PROJECT-0077B6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/JuliusLopez-dev/TUSK)
 
 ---
 
-### `[02] AURORA EHR — Electronic Health Record System`
+### `02 / AURORA EHR`
 
-**Browser-Based Electronic Health Record Application**
+**Electronic Health Record System**
 
-A demonstration EHR application inspired by real-world electronic health record systems, designed to organize and manage patient-related information through a web interface.
+A browser-based demonstration application inspired by real-world Electronic Health Record systems, designed to organize patient information and healthcare-related records.
 
-**Key Components:**
+**Technology Stack**
+
+`HTML` `CSS` `JavaScript` `PHP` `MySQL`
+
+**Features & Implementation**
 
 - Patient registration and management.
-- Medical history records.
-- Allergy and medication information.
+- Medical history documentation.
+- Allergy and medication records.
 - Vital signs documentation.
-- Structured healthcare information management.
+- Structured patient information management.
 
-**Technologies:** `HTML` `CSS` `JavaScript` `PHP` `MySQL`
-
-[View Project](https://github.com/Azariel605)
+[Explore My Repositories](https://github.com/JuliusLopez-dev?tab=repositories)
 
 ---
 
-### `[03] Student Activity System`
+### `03 / STUDENT ACTIVITY SYSTEM`
 
 **Web-Based Student Activity Management Application**
 
-A web application focused on managing student activities and providing an organized interface for student-related information and administrative operations.
+A web application focused on organizing student-related information and activity management through an accessible interface.
 
-**Key Components:**
+**Technology Stack**
+
+`Python` `Flask` `HTML` `CSS`
+
+**Features & Implementation**
 
 - User authentication.
 - Login interface.
 - Student activity management.
-- Structured application workflow.
+- Application workflow organization.
 
-**Technologies:** `Python` `Flask` `HTML` `CSS`
-
-[Explore Repositories](https://github.com/Azariel605?tab=repositories)
+[Explore My Repositories](https://github.com/JuliusLopez-dev?tab=repositories)
 
 ---
 
-### `[04] 2D Satellite Annotator`
+### `04 / 2D SATELLITE ANNOTATOR`
 
-**Image Annotation Project**
+**Satellite Image Annotation Project**
 
-A project-based image annotation activity involving the use of company-provided software utilities to annotate and label satellite imagery.
+A project-based image annotation activity utilizing company-provided software utilities to annotate and label satellite imagery.
 
-**Key Components:**
+**Key Components**
 
-- Image annotation.
-- Satellite image analysis.
+- Satellite image annotation.
 - Visual data labeling.
-- Annotation workflow and accuracy.
+- Image-based data processing.
+- Annotation accuracy and consistency.
 
 ---
 
-## `04 // GITHUB ANALYTICS`
+## `04. DEVELOPMENT ACTIVITY`
 
-\<div align="center">
+<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Azariel605&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=Azariel605\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00BFFF\&icon_color=00BFFF\&text_color=C9D1D9)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JuliusLopez-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF&text_color=C9D1D9" />
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Azariel605&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Azariel605\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00BFFF\&text_color=C9D1D9)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuliusLopez-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=00BFFF&text_color=C9D1D9" />
 
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Azariel605&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF](https://github-readme-streak-stats.herokuapp.com/?user=Azariel605\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00BFFF\&fire=00BFFF\&currStreakLabel=00BFFF)" />
+<img width="95%" src="https://streak-stats.demolab.com/?user=JuliusLopez-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" />
 
-\</div>
+</div>
 
 ---
 
-## `05 // CURRENT OBJECTIVES`
+## `05. CURRENT OBJECTIVES`
 
 ```python
 developer = {
-    "currently_learning": [
+    "learning": [
         "Advanced JavaScript",
+        "Data Structures & Algorithms",
         "Backend Development",
-        "Software Architecture",
-        "Data Structures & Algorithms"
+        "Software Architecture"
     ],
 
-    "currently_building": [
-        "Web Applications",
-        "API-Integrated Systems",
-        "AI-Powered Applications"
+    "exploring": [
+        "AI Integration",
+        "Cloud Infrastructure",
+        "API Development",
+        "Database Optimization"
     ],
 
-    "future_goals": [
+    "goals": [
         "Become a professional Full-Stack Developer",
-        "Improve problem-solving skills",
-        "Build scalable software systems",
+        "Build scalable applications",
+        "Improve problem-solving abilities",
         "Contribute to real-world projects"
     ]
 }
 
-for goal in developer["future_goals"]:
-    print(f"[IN PROGRESS] {goal}")
+print("[SYSTEM] Development in progress...")
 ```
 
 ---
 
-## `06 // CONNECT WITH ME`
+## `06. ESTABLISH CONNECTION`
 
-I'm always interested in learning, collaborating, and exploring opportunities in software development.
+Interested in software development, collaboration, and exploring new technologies?
 
-\<p align="center"> \<a href="[https://github.com/Azariel605](https://github.com/Azariel605)"> \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=00BFFF)" /> \</a> \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00BFFF](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=00BFFF)" /> \</a> \</p>
+Let's connect and build something meaningful.
 
-\<div align="center">
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)](https://github.com/JuliusLopez-dev)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00BFFF)](https://www.linkedin.com/)
 
 ```bash
-$ echo "Thanks for visiting my profile!"
-> Keep learning. Keep building. Keep improving.
+┌──(julius㉿developer)-[~]
+└─$ echo "Thanks for visiting my profile!"
+
+> Connection established.
+> Keep learning. Keep building.
+> END_OF_TRANSMISSION_
 ```
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0077B6,100:00BFFF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:001F3F,50:0077B6,100:00BFFF\&height=100\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:00BFFF&height=100&section=footer" width="100%" />
 
-**`// END OF TRANSMISSION_`**
+**`© JULIUSLOPEZ-DEV | BUILT WITH CURIOSITY & CODE`**
 
-\</div>
+</div>
